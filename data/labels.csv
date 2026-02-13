@@ -1,0 +1,16 @@
+filename,route,label,session_num,duration_min,notes,date_recorded
+Route1_Normal_001.csv,Route1,Normal,1,5.2,Normal baseline driving,2025-12-28 15:37:00
+Route1_Alert_001.csv,Route1,Alert,1,6.2,Alert focused driving,2025-12-28 16:00:00
+Route1_Drowsy_001.csv,Route1,Drowsy,1,6.6,Drowsy driving state,2025-12-28 16:30:00
+Route1_Fatigued_001.csv,Route1,Fatigued,1,5.6,Fatigued driving state,2025-12-28 17:00:00
+Route1_Severely_Fatigued_001.csv,Route1,Severely_Fatigued,1,1.8,Severely fatigued state,2025-12-28 17:30:00
+Route2_Normal_001.csv,Route2,Normal,1,2.4,Normal baseline driving,2025-12-29 10:00:00
+Route2_Alert_001.csv,Route2,Alert,1,2.4,Alert focused driving,2025-12-29 10:30:00
+Route2_Drowsy_001.csv,Route2,Drowsy,1,2.0,Drowsy driving state,2025-12-29 11:00:00
+Route2_Fatigued_001.csv,Route2,Fatigued,1,2.3,Fatigued driving state,2025-12-29 11:30:00
+Route2_Severely_Fatigued_001.csv,Route2,Severely_Fatigued,1,2.1,Severely fatigued state,2025-12-29 12:00:00
+Route3_Normal_001.csv,Route3,Normal,1,6.7,Normal baseline driving,2025-12-30 14:00:00
+Route3_Alert_001.csv,Route3,Alert,1,5.4,Alert focused driving,2025-12-30 14:30:00
+Route3_Drowsy_001.csv,Route3,Drowsy,1,5.2,Drowsy driving state,2025-12-30 15:00:00
+Route3_Fatigued_001.csv,Route3,Fatigued,1,5.8,Fatigued driving state,2025-12-30 15:30:00
+Route3_Severely_Fatigued_001.csv,Route3,Severely_Fatigued,1,6.0,Severely fatigued state,2025-12-30 16:00:00

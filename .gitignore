@@ -1,0 +1,53 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+
+# Python local files
+.python-version
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Ignore wheel and egg files
+*.whl
+*.egg
+
+# Ignore compiled C extensions
+*.so
+*.pyd
+
+# Large model and data files (>100MB for GitHub)
+MODELS/MANUAL_LABEL/*.pkl
+MODELS/AUTO_LABEL/*.pkl
+DATA/PROCESSED/ALL_SESSIONS_PROCESSED.csv
+MODELS/AUTO_LABEL/backups/
